@@ -9,10 +9,11 @@ modality: video
 featured: true
 draft: false
 summary: >-
-  MMLombard-FLD compares how a speaker’s voice and facial movements change
-  together in quiet and noisy conditions. It uses this involuntary response,
-  known as the Lombard effect, to distinguish live speakers from video replays
-  and deepfakes.
+  Uses noise-induced changes in speech and facial movements (the Lombard
+  effect) to distinguish live speakers from video replays and deepfakes.
+figure: /assets/papers/mmlombard-fld.svg
+figureAlt: A speaker changes vocal intensity and mouth opening as background noise increases.
+figureSource: Original schematic based on the public MMLombard-FLD summary.
 ---
 
 Face liveness detection using coordinated changes in vocal intensity and facial articulation.

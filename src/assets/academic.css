@@ -50,4 +50,5 @@ html{scroll-padding-top:calc(var(--masthead-height,160px) + 16px)}.masthead{posi
 /* Adapt to the viewport; allow horizontal scrolling only for actual overflow. */
 html{overflow-x:auto}
 .paper-row > .paper-copy:only-child{grid-column:1/-1}
-.paper-copy span.paper-title{font-weight:700;text-decoration:none}
+.paper-copy span.paper-title{color:var(--blue)}
+@media(max-width:1000px){.paper-figure:has(img[src$="mmlombard-fld.svg"]){padding-top:18px}}
