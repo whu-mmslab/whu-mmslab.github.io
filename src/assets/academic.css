@@ -51,4 +51,4 @@ html{scroll-padding-top:calc(var(--masthead-height,160px) + 16px)}.masthead{posi
 html{overflow-x:auto}
 .paper-row > .paper-copy:only-child{grid-column:1/-1}
 .paper-copy span.paper-title{color:var(--blue)}
-.paper-figure:has(img[src$="mmlombard-fld-fig3.png"]){padding-top:calc(1.2rem + 16px)}
+@media(max-width:1000px){.paper-figure:has(img[src$="mmlombard-fld.svg"]){padding-top:18px}}
