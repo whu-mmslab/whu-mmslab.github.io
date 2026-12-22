@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "date": "2026-11",
+      "icon": "🎉",
+      "text": "Our paper",
+      "title": "MMLombard-FLD: Multimodal Lombard Effect for Face Liveness Detection",
+      "url": "https://whu-mmslab.github.io/publications/",
+      "suffix": "was accepted at AAAI 2027.",
+      "source": "https://whu-mmslab.github.io/publications/",
+      "draft": false,
+      "textZh": "团队论文",
+      "suffixZh": "获 AAAI 2027 录用。"
+    },
+    {
       "date": "2026-09",
       "icon": "📣",
       "text": "Our team members are co-organizing the",
