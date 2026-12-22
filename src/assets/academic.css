@@ -51,4 +51,11 @@ html{scroll-padding-top:calc(var(--masthead-height,160px) + 16px)}.masthead{posi
 html{overflow-x:auto}
 .paper-row > .paper-copy:only-child{grid-column:1/-1}
 .paper-copy span.paper-title{color:var(--blue)}
-.paper-figure:has(img[src$="mmlombard-fld-fig3.png"]){padding-top:calc(1.2rem + 16px)}
+.paper-row:has([data-paper="mmlombard-fld"]) .paper-figure{padding-top:calc(1.2rem + 16px);box-shadow:none}
+.paper-row:has([data-paper="mmlombard-fld"]) img{box-shadow:3px 5px 7px #0003}
+.paper-row:has([data-paper="mmlombard-fld"]) .venue-ribbon{top:0;left:0}
+.paper-row:has([data-paper="mmlombard-fld"]) .paper-title{display:block;font-weight:700;margin-bottom:.35em}
+.paper-row:has([data-paper="mmlombard-fld"]) .paper-citation>strong:last-child{display:block}
+.paper-row:has([data-paper="mmlombard-fld"]) .paper-citation>strong:first-of-type,.paper-row:has([data-paper="mmlombard-fld"]) sup{color:var(--blue)}
+.paper-row:has([data-paper="mmlombard-fld"]) sup{line-height:0}
+@media(min-width:1001px){.paper-row:has([data-paper="mmlombard-fld"]){grid-template-columns:44% minmax(0,1fr);gap:2.6%}}

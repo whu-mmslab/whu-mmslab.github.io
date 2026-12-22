@@ -8,9 +8,11 @@ direction: security
 modality: video
 featured: true
 draft: false
+demo: 'https://www.junxue.tech/mmlombard/#genuine'
 summary: >-
-  Uses noise-induced changes in speech and facial movements (the Lombard
-  effect) to distinguish live speakers from video replays and deepfakes.
+  In noisy environments, speakers instinctively raise their voices and make
+  larger lip and jaw movements. MMLombard-FLD uses this coordinated response,
+  known as the multimodal Lombard effect, as a cue for face liveness detection.
 figure: /assets/papers/mmlombard-fld-fig3.png
 figureAlt: Neural mechanism of the Lombard effect, liveness detection system overview, and four stages of the MMLombard-FLD architecture.
 figureSource: MMLombard-FLD, Figure 3, page 4.
