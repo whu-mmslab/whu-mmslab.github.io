@@ -3,7 +3,7 @@ title: "MMLombard-FLD: Multimodal Lombard Effect for Face Liveness Detection"
 year: 2027
 venue: AAAI
 status: Accepted
-authors: Jun Xue, Yihuan Huang, Yanzhen Ren, Yi Chai, Guangxiang Feng, Zhuolin Yi, Zicheng Su, Chi Zhang, Haolin Wang
+authors: Jun Xue, Yihuan Huang, Yanzhen Ren, Yi Chai, Guanxiang Feng, Zhuolin Yi, Zicheng Su, Chi Zhang, Haolin Wang
 direction: security
 modality: video
 featured: true
