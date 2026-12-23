@@ -56,6 +56,15 @@ h4{font-size:1rem}
 .page{min-height:65vh}
 .introduction{line-height:1.72}
 .introduction p{margin:0 0 .45em}
+.introduction h3{margin:.9em 0 .3em}
+.introduction .section-title{margin-bottom:.6rem}
+.introduction .intro-directions a{font-weight:400}
+.intro-directions li+li{margin-top:.3em}
+.team-count span{display:inline-block}
+.introduction h3,.introduction p,.intro-directions li{text-wrap:pretty}
+.introduction:lang(zh-CN) .intro-directions a{white-space:nowrap}
+.introduction:lang(zh-CN) .intro-text,.introduction:lang(zh-CN) .intro-directions{max-inline-size:52em}
+@media(max-width:640px){.introduction:lang(zh-CN) .intro-text:last-child{text-wrap:balance}}
 .introduction a,.news-list a,a.paper-title{text-decoration:underline;text-decoration-thickness:1px}
 .introduction a{font-weight:600}
 .section{margin-top:24px}
