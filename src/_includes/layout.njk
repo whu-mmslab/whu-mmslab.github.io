@@ -10,8 +10,42 @@ updateHeaderHeight();
 if (window.ResizeObserver) new ResizeObserver(updateHeaderHeight).observe(masthead);
 else window.addEventListener("resize", updateHeaderHeight);
 </script>
-<div class="site-shell{% if page.url == '/people/ren-yanzhen/' %} profile-layout{% endif %}"><aside class="lab-sidebar"><a class="lab-emblem" href="{{ '/' | relative(page.url) }}" aria-label="MMSLAB"><img src="{{ '/assets/mmslab-logo.png' | relative(page.url) }}" alt="MMSLAB" width="336" height="249" decoding="async"></a><p class="sidebar-name">MMSLAB 多媒体安全实验室</p><p class="sidebar-institution">{{ site.institution }}</p><p class="sidebar-description">多媒体安全 · 信息隐藏</p><ul class="sidebar-links"><li><span aria-hidden="true">⌖</span> 中国，武汉</li><li><span aria-hidden="true">👤</span> 团队负责人：<a href="{{ '/people/ren-yanzhen/' | relative(page.url) }}"><strong>任延珍 教授</strong></a></li><li><a href="mailto:renyz@whu.edu.cn">✉ renyz@whu.edu.cn</a></li></ul></aside><main id="main">{{ content | safe }}</main></div>
+<div class="site-shell{% if page.url == '/people/ren-yanzhen/' %} profile-layout{% endif %}"><aside class="lab-sidebar">
+  <a class="lab-emblem" href="{{ '/' | relative(page.url) }}" aria-label="MMSLAB">
+    <img src="{{ '/assets/mmslab-logo.png' | relative(page.url) }}" alt="MMSLAB" width="336" height="249" decoding="async">
+  </a>
+  <div class="lab-identity">
+    <p class="sidebar-name">多媒体安全实验室</p>
+    <p class="sidebar-institution">{{ site.institution }}</p>
+  </div>
+  <ul class="sidebar-links">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>中国，武汉</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2c0-8 16-8 16 0v2Z"/></svg><a href="{{ '/people/ren-yanzhen/' | relative(page.url) }}">任延珍 教授</a></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:{{ faculty.email }}">{{ faculty.email }}</a></li>
+  </ul>
+</aside>
+<main id="main">{{ content | safe }}</main></div>
 <script>
+// Follow the visible home section as well as explicit anchor navigation.
+const home = document.querySelector('.home');
+if (home) {
+  const links = Array.from(masthead.querySelectorAll('nav a'));
+  const targets = links.filter(a => a.hash).map(a => [a, document.getElementById(a.hash.slice(1))]);
+  const markSection = () => {
+    let active = links[0];
+    const top = masthead.offsetHeight + 48;
+    for (const [link, section] of targets) {
+      if (section && section.getBoundingClientRect().top <= top) active = link;
+    }
+    for (const link of links) {
+      if (link === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  };
+  window.addEventListener('scroll', markSection, {passive:true});
+  window.addEventListener('resize', markSection);
+  markSection();
+}
 // Keep the lab website open when following external web resources.
 document.querySelectorAll('a[href]').forEach(link => {
   const url = new URL(link.getAttribute('href'), location.href);

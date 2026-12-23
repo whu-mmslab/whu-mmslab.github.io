@@ -3,4 +3,19 @@ layout: layout.njk
 title: 研究成果
 permalink: /publications/index.html
 ---
-<section class="page">{% for group in collections.published | years %}<h2 class="year">{{ group.year }}</h2>{% set items = group.papers %}{% include 'cards.njk' %}{% endfor %}</section>
+{% set years = collections.published | years %}
+<section class="page archive">
+  <div class="archive-header">
+    <h1>论文成果</h1>
+    <nav class="section-links" aria-label="按年份浏览">
+      {% for group in years %}<a href="#year-{{ group.year | string | truncate(4, true, '') }}">{{ group.year }}</a>{% endfor %}
+    </nav>
+  </div>
+  {% for group in years %}
+  <section id="year-{{ group.year | string | truncate(4, true, '') }}">
+    <h2 class="year">{{ group.year }}</h2>
+    {% set items = group.papers %}
+    {% include 'cards.njk' %}
+  </section>
+  {% endfor %}
+</section>
