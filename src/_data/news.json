@@ -37,6 +37,18 @@
       "suffixZh": ""
     },
     {
+      "date": "2026-06",
+      "icon": "🎉",
+      "text": "Accepted to Interspeech 2026:",
+      "title": "Exploring the Scale and Diversity of Speech Anti-spoofing Datasets: Experiments and Analysis",
+      "url": "https://arxiv.org/abs/2606.08038",
+      "suffix": "",
+      "source": "https://www.junxue.tech/",
+      "draft": false,
+      "textZh": "论文获 Interspeech 2026 录用：",
+      "suffixZh": ""
+    },
+    {
       "date": "2026-05",
       "icon": "🎉",
       "text": "Accepted to IJCAI 2026:",
@@ -82,6 +94,18 @@
       "source": "https://www.junxue.tech/",
       "draft": false,
       "textZh": "论文获 CVPR 2026 录用：",
+      "suffixZh": ""
+    },
+    {
+      "date": "2026-03",
+      "icon": "🎉",
+      "text": "Accepted to ICME 2026:",
+      "title": "PASE: Phoneme-Aware Speech Encoder to Improve Lip Sync Accuracy for Talking Head Synthesis",
+      "url": "https://arxiv.org/abs/2504.05803",
+      "suffix": "",
+      "source": "https://www.junxue.tech/",
+      "draft": false,
+      "textZh": "论文获 ICME 2026 录用：",
       "suffixZh": ""
     }
   ]

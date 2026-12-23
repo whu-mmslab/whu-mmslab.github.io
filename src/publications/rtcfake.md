@@ -16,7 +16,8 @@ draft: false
 paper: 'https://aclanthology.org/2026.findings-acl.285/'
 code: ''
 demo: 'https://www.junxue.tech/RTCFake-demo/dataset.html'
-data: 'https://www.junxue.tech/RTCFake-demo/dataset.html'
+data: 'https://huggingface.co/datasets/JunXueTech/RTCFake'
+datasetName: RTCFake
 source: Public papers and team research reports
 resourceName: RTCFake
 problem: >-

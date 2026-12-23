@@ -14,7 +14,8 @@ featured: true
 draft: false
 paper: 'https://arxiv.org/abs/2607.17761'
 code: 'https://github.com/JunXue-tech/TFCL'
-data: ''
+data: 'https://huggingface.co/datasets/JunXueTech/TFCL'
+datasetName: TFCL
 source: Public papers and team research reports
 resourceName: TFCL
 problem: >-
